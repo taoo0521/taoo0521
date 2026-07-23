@@ -64,6 +64,16 @@ const josh = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=taoo0521&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </p>
 
+## 🎴 Stat Kartalar
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details.svg?username=taoo0521&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats.svg?username=taoo0521&theme=github_dark" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language.svg?username=taoo0521&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time.svg?username=taoo0521&theme=github_dark&utcOffset=5" />
+</p>
+
 ## 📫 Bog'lanish
 <p align="center">
   <a href="https://t.me/rrb21x" target="_blank">
