@@ -64,49 +64,6 @@ const josh = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=taoo0521&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </p>
 
-## 🐍 Contribution Snake
-<p align="center">
-  <img src="https://raw.githubusercontent.com/taoo0521/taoo0521/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</p>
-
-> ⚠️ Snake animatsiyasi ishlashi uchun repo ichida `.github/workflows/snake.yml` fayli kerak. Quyidagi kodni nusxalab, o'sha nom bilan saqla:
-
-```yaml
-name: Generate Snake Animation
-
-on:
-  schedule:
-    - cron: "0 0 * * *"   # har kuni yarim tunda avtomatik yangilanadi
-  workflow_dispatch: {}    # qo'lda ham ishga tushirish mumkin
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    permissions:
-      contents: write
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate snake animation SVG
-        uses: Platane/snk@v3
-        with:
-          github_user_name: taoo0521
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push output to output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
----
-
 ## 📫 Bog'lanish
 <p align="center">
   <a href="https://t.me/rrb21x" target="_blank">
